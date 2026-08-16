@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aventureros de la Matemática · 7° grado</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="marca">
+        <div class="icono">🧭</div>
+        <div>
+          <h1>Aventureros de la Matemática</h1>
+          <p class="subtitulo">Actividades interactivas · 7° grado</p>
+        </div>
+      </div>
+      <div id="chip-alumno" class="chip-alumno">👤 Ingresar nombre</div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+    <section class="intro-landing">
+      <h2>Elegí una actividad para practicar</h2>
+      <p>
+        Cada actividad repasa temas del cuadernillo "Aventureros de la Matemática".
+        Resolvé los ejercicios, corregí al instante y tu resultado queda
+        registrado automáticamente.
+      </p>
+    </section>
+
+    <div id="listado-bloques">
+      <!-- Este contenido se genera automáticamente desde js/activities-data.js -->
+    </div>
+  </main>
+
+  <footer class="app-footer">
+    Dirección General de Escuelas · Mendoza — Material basado en "Aventureros de la Matemática, 7° grado"
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/activities-data.js"></script>
+  <script src="js/common.js"></script>
+  <script>
+    function renderizarLanding() {
+      const contenedor = document.getElementById("listado-bloques");
+
+      // Agrupar actividades por bloque temático, respetando el
+      // orden en que aparecen dentro de ACTIVIDADES.
+      const bloques = [];
+      ACTIVIDADES.forEach((act) => {
+        let bloque = bloques.find((b) => b.nombre === act.bloque);
+        if (!bloque) {
+          bloque = { nombre: act.bloque, actividades: [] };
+          bloques.push(bloque);
+        }
+        bloque.actividades.push(act);
+      });
+
+      contenedor.innerHTML = bloques.map((bloque) => `
+        <section class="bloque-tematico">
+          <h3>${bloque.nombre}</h3>
+          <div class="grilla-actividades">
+            ${bloque.actividades.map((act) => tarjetaHTML(act)).join("")}
+          </div>
+        </section>
+      `).join("");
+    }
+
+    function tarjetaHTML(act) {
+      const eje = EJES_INFO[act.eje] || { nombre: act.eje, clase: "" };
+      return `
+        <article class="tarjeta-actividad">
+          <span class="eje-etiqueta ${eje.clase}">${eje.nombre}</span>
+          <h4>${act.titulo}</h4>
+          <p>${act.descripcion}</p>
+          <div class="meta">
+            <span>📝 ${act.preguntas} ejercicios</span>
+            <span>⏱ ~${act.duracion} min</span>
+          </div>
+          <a class="boton" href="${act.archivo}">Comenzar</a>
+        </article>
+      `;
+    }
+
+    renderizarLanding();
+    inicializarChipAlumno();
+  </script>
+</body>
+</html>

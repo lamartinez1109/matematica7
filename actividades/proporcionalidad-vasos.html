@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proporcionalidad directa | Aventureros de la Matemática</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="volver-link" href="../index.html">⬅ Volver al índice</a>
+      <div id="chip-alumno" class="chip-alumno">👤 Ingresar nombre</div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <section class="actividad-header">
+      <h2>Proporcionalidad directa: vasos y litros de gaseosa</h2>
+      <p class="descripcion-contexto">
+        En la cantina, cada vaso de gaseosa contiene siempre la misma cantidad
+        de líquido. Usá esa relación de proporcionalidad directa para resolver
+        los ejercicios. Podés escribir fracciones como "3/4" o el número
+        decimal equivalente (0,75).
+      </p>
+      <table>
+        <thead><tr><th>Cantidad de vasos</th><th>1</th><th>2</th><th>3</th><th>4</th><th>6</th><th>14</th></tr></thead>
+        <tbody>
+          <tr><td>Litros de gaseosa</td><td>?</td><td>?</td><td>3/4</td><td>1</td><td>1,5</td><td>?</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="tarjeta-consigna" id="lista-preguntas">
+
+      <div class="pregunta" data-enunciado-corto="Litros para 1 vaso">
+        <label>1. ¿Cuántos litros de gaseosa hay en 1 vaso?</label>
+        <div class="fila-respuesta">
+          <input type="text" data-respuesta="0.25" data-tipo="numero" data-tolerancia="0.01" placeholder="litros" />
+          <span>litros</span>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Litros para 2 vasos">
+        <label>2. ¿Cuántos litros hay en 2 vasos?</label>
+        <div class="fila-respuesta">
+          <input type="text" data-respuesta="0.5" data-tipo="numero" data-tolerancia="0.01" placeholder="litros" />
+          <span>litros</span>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Litros para 14 vasos">
+        <label>3. ¿Cuántos litros se necesitan para 14 vasos?</label>
+        <div class="fila-respuesta">
+          <input type="text" data-respuesta="3.5" data-tipo="numero" data-tolerancia="0.01" placeholder="litros" />
+          <span>litros</span>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Vasos con 1,5 litros">
+        <label>4. Con 1,5 litros de gaseosa, ¿cuántos vasos se pueden llenar?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="6" data-tolerancia="0" placeholder="vasos" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Constante de proporcionalidad">
+        <label>5. ¿Cuál es la constante de proporcionalidad (litros por cada vaso)?</label>
+        <div class="fila-respuesta">
+          <input type="text" data-respuesta="0.25" data-tipo="numero" data-tolerancia="0.01" placeholder="k =" />
+        </div>
+        <span class="ayuda">Es el número que multiplica a la cantidad de vasos para obtener los litros.</span>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Litros para 50 vasos usando la fórmula">
+        <label>6. Usando la fórmula L = 0,25 · v, ¿cuántos litros se necesitan para 50 vasos?</label>
+        <div class="fila-respuesta">
+          <input type="text" data-respuesta="12.5" data-tipo="numero" data-tolerancia="0.01" placeholder="litros" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Vasos para 100 litros">
+        <label>7. Si un evento necesita 100 litros de gaseosa, ¿cuántos vasos se pueden servir?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="400" data-tolerancia="0" placeholder="vasos" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="¿Es proporcionalidad directa? (sí/no)">
+        <label>8. ¿Esta relación entre cantidad de vasos y litros de gaseosa es una proporcionalidad directa?</label>
+        <div class="opciones-mc">
+          <label><input type="radio" name="p8" value="si" data-respuesta="si" /> Sí, porque al doble de vasos le corresponde el doble de litros.</label>
+          <label><input type="radio" name="p8" value="no1" /> No, porque los litros no dependen de la cantidad de vasos.</label>
+          <label><input type="radio" name="p8" value="no2" /> No, porque la relación cambia todo el tiempo.</label>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Punto por el que pasa el gráfico">
+        <label>9. En el gráfico de esta relación, los puntos alineados ¿por qué punto pasarían si se pudiera considerar 0 vasos?</label>
+        <div class="opciones-mc">
+          <label><input type="radio" name="p9" value="a" data-respuesta="a" /> (0, 0)</label>
+          <label><input type="radio" name="p9" value="b" /> (1, 0)</label>
+          <label><input type="radio" name="p9" value="c" /> (0, 1)</label>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+    </section>
+
+    <section class="panel-controles">
+      <span>9 ejercicios para resolver</span>
+      <button class="boton" id="btn-corregir">Corregir</button>
+    </section>
+
+    <section id="resultado-final" class="resultado-final" style="display:none;">
+      <div class="puntaje-grande" id="texto-puntaje"></div>
+      <p id="texto-mensaje"></p>
+      <div class="estado-envio" id="estado-envio"></div>
+      <a class="boton secundario" href="../index.html">Volver al índice</a>
+    </section>
+
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/activities-data.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="proporcionalidad-vasos.js"></script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Cantina: decimales | Aventureros de la Matemática</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="volver-link" href="../index.html">⬅ Volver al índice</a>
+      <div id="chip-alumno" class="chip-alumno">👤 Ingresar nombre</div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <section class="actividad-header">
+      <h2>La Cantina: cálculo con decimales</h2>
+      <p class="descripcion-contexto">
+        En la cantina del club se puede pagar al contado o con billetera virtual
+        (con un pequeño recargo). Usá la siguiente lista de precios para resolver
+        los ejercicios. Podés escribir los decimales con coma o con punto.
+      </p>
+      <table>
+        <thead><tr><th>Producto</th><th>Pago contado</th><th>Pago con billetera virtual</th></tr></thead>
+        <tbody>
+          <tr><td>Pancho</td><td>$3.250</td><td>$3.450,75</td></tr>
+          <tr><td>Vaso de gaseosa</td><td>$1.450</td><td>$1.620,50</td></tr>
+          <tr><td>Porción de pizza</td><td>$2.800</td><td>$3.005,60</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="tarjeta-consigna" id="lista-preguntas">
+
+      <div class="pregunta" data-enunciado-corto="Diferencia de precio del pancho">
+        <label>1. ¿Cuál es la diferencia de precio del pancho entre pago contado y billetera virtual?</label>
+        <div class="fila-respuesta">
+          <span>$</span>
+          <input type="text" data-respuesta="200.75" data-tipo="numero" data-tolerancia="0.01" placeholder="0,00" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="18 vasos de gaseosa al contado">
+        <label>2. ¿Cuánto se recauda por la venta de 18 vasos de gaseosa pagados al contado?</label>
+        <div class="fila-respuesta">
+          <span>$</span>
+          <input type="text" data-respuesta="26100" data-tipo="numero" data-tolerancia="0.5" placeholder="0,00" />
+        </div>
+        <span class="ayuda">Podés pensar 18 como 20 − 2.</span>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="18 vasos de gaseosa con billetera virtual">
+        <label>3. ¿Cuánto se recauda por la venta de esos mismos 18 vasos pero pagados con billetera virtual?</label>
+        <div class="fila-respuesta">
+          <span>$</span>
+          <input type="text" data-respuesta="29169" data-tipo="numero" data-tolerancia="0.5" placeholder="0,00" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="18 panchos al contado">
+        <label>4. Usando la misma estrategia (pensar 18 como 20 − 2), ¿cuánto se recauda por 18 panchos pagados al contado?</label>
+        <div class="fila-respuesta">
+          <span>$</span>
+          <input type="text" data-respuesta="58500" data-tipo="numero" data-tolerancia="0.5" placeholder="0,00" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="18 panchos con billetera virtual">
+        <label>5. ¿Y cuánto se recauda por esos 18 panchos pagados con billetera virtual?</label>
+        <div class="fila-respuesta">
+          <span>$</span>
+          <input type="text" data-respuesta="62113.5" data-tipo="numero" data-tolerancia="1" placeholder="0,00" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="4 porciones de pizza con billetera virtual">
+        <label>6. Un cliente pide 4 porciones de pizza y paga con billetera virtual. ¿Cuánto debe pagar? (podés pensar el 4 como el doble del doble)</label>
+        <div class="fila-respuesta">
+          <span>$</span>
+          <input type="text" data-respuesta="12022.4" data-tipo="numero" data-tolerancia="0.5" placeholder="0,00" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Compra de 4 chicos con billetera virtual (pancho + pizza + gaseosa)">
+        <label>
+          7. Cuatro chicos compran, cada uno, un pancho + una porción de pizza + un vaso de gaseosa,
+          y pagan con billetera virtual. ¿Cuánto pagaron entre los cuatro en total?
+        </label>
+        <div class="fila-respuesta">
+          <span>$</span>
+          <input type="text" data-respuesta="32307.4" data-tipo="numero" data-tolerancia="1" placeholder="0,00" />
+        </div>
+        <span class="ayuda">Un chico paga 3.450,75 + 3.005,60 + 1.620,50. Multiplicá ese total por 4.</span>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Ahorro de esos 4 chicos si pagaban al contado">
+        <label>8. ¿Cuánto se hubiesen ahorrado esos 4 chicos si pagaban todo al contado?</label>
+        <div class="fila-respuesta">
+          <span>$</span>
+          <input type="text" data-respuesta="2307.4" data-tipo="numero" data-tolerancia="1" placeholder="0,00" />
+        </div>
+        <span class="ayuda">Comparalo con el total pagado con billetera virtual.</span>
+        <span class="retro"></span>
+      </div>
+
+    </section>
+
+    <section class="panel-controles">
+      <span>8 ejercicios para resolver</span>
+      <button class="boton" id="btn-corregir">Corregir</button>
+    </section>
+
+    <section id="resultado-final" class="resultado-final" style="display:none;">
+      <div class="puntaje-grande" id="texto-puntaje"></div>
+      <p id="texto-mensaje"></p>
+      <div class="estado-envio" id="estado-envio"></div>
+      <a class="boton secundario" href="../index.html">Volver al índice</a>
+    </section>
+
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/activities-data.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="cantina-decimales.js"></script>
+</body>
+</html>

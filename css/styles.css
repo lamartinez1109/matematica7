@@ -1,0 +1,410 @@
+/* ============================================================
+   Aventureros de la Matemática - 7° grado
+   Hoja de estilos compartida
+   ============================================================ */
+
+:root {
+  --azul-oscuro: #1b3a63;
+  --azul: #1f6fb2;
+  --azul-claro: #4fa3e0;
+  --celeste: #eaf4fc;
+  --dorado: #d4a13d;
+  --dorado-claro: #f3ddac;
+  --verde-ok: #2e9e5b;
+  --rojo-error: #c0392b;
+  --gris-texto: #364150;
+  --gris-suave: #6b7686;
+  --blanco: #ffffff;
+  --sombra: 0 6px 18px rgba(27, 58, 99, 0.12);
+  --radio: 14px;
+  --fuente: "Segoe UI", Verdana, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--fuente);
+  color: var(--gris-texto);
+  background: linear-gradient(180deg, #eaf4fc 0%, #f7fbff 40%, #ffffff 100%);
+  min-height: 100vh;
+}
+
+a { color: inherit; text-decoration: none; }
+
+/* ---------- Barra superior ---------- */
+.app-header {
+  background: linear-gradient(120deg, var(--azul-oscuro), var(--azul));
+  color: var(--blanco);
+  padding: 22px 24px;
+  box-shadow: var(--sombra);
+}
+
+.app-header .header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.app-header .marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.app-header .marca .icono {
+  font-size: 30px;
+  background: rgba(255,255,255,0.15);
+  width: 48px;
+  height: 48px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+.app-header .subtitulo {
+  margin: 2px 0 0;
+  font-size: 0.85rem;
+  color: #cfe4f7;
+}
+
+.volver-link {
+  background: rgba(255,255,255,0.15);
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  transition: background .2s;
+}
+.volver-link:hover { background: rgba(255,255,255,0.28); }
+
+/* ---------- Nombre de estudiante (persistente) ---------- */
+.chip-alumno {
+  background: rgba(255,255,255,0.15);
+  border: 1px solid rgba(255,255,255,0.4);
+  padding: 6px 12px;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.chip-alumno:hover { background: rgba(255,255,255,0.25); }
+
+/* ---------- Contenedor general ---------- */
+.contenedor {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 28px 20px 60px;
+}
+
+.intro-landing {
+  text-align: center;
+  margin-bottom: 34px;
+}
+.intro-landing h2 {
+  color: var(--azul-oscuro);
+  font-size: 1.5rem;
+  margin-bottom: 6px;
+}
+.intro-landing p {
+  color: var(--gris-suave);
+  max-width: 640px;
+  margin: 0 auto;
+}
+
+/* ---------- Bloques temáticos (agrupadores del índice) ---------- */
+.bloque-tematico {
+  margin-bottom: 38px;
+}
+.bloque-tematico h3 {
+  color: var(--azul-oscuro);
+  border-left: 6px solid var(--dorado);
+  padding-left: 12px;
+  font-size: 1.15rem;
+  margin-bottom: 16px;
+}
+
+/* ---------- Grilla de tarjetas de actividades ---------- */
+.grilla-actividades {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 18px;
+}
+
+.tarjeta-actividad {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  border: 1px solid #e2edf6;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.tarjeta-actividad:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 26px rgba(27,58,99,0.18);
+}
+
+.tarjeta-actividad .eje-etiqueta {
+  align-self: flex-start;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  text-transform: uppercase;
+  padding: 4px 10px;
+  border-radius: 999px;
+  color: var(--blanco);
+}
+.eje-numero        { background: #2b7fb8; }
+.eje-geometria      { background: #3ba07c; }
+.eje-estadistica    { background: #8b5fbf; }
+.eje-algebra        { background: #c98a2c; }
+
+.tarjeta-actividad h4 {
+  margin: 4px 0 0;
+  color: var(--azul-oscuro);
+  font-size: 1.05rem;
+}
+.tarjeta-actividad p {
+  margin: 0;
+  color: var(--gris-suave);
+  font-size: 0.9rem;
+  flex-grow: 1;
+}
+
+.tarjeta-actividad .meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.78rem;
+  color: var(--gris-suave);
+  margin-top: 4px;
+}
+
+.boton {
+  display: inline-block;
+  background: var(--azul);
+  color: var(--blanco);
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-size: 0.92rem;
+  font-weight: 600;
+  text-align: center;
+  transition: background .15s;
+}
+.boton:hover { background: var(--azul-oscuro); }
+.boton.secundario {
+  background: var(--blanco);
+  color: var(--azul);
+  border: 2px solid var(--azul);
+}
+.boton.secundario:hover { background: var(--celeste); }
+.boton.exito { background: var(--verde-ok); }
+.boton.exito:hover { background: #237a45; }
+.boton:disabled { opacity: .55; cursor: not-allowed; }
+
+/* ---------- Encabezado dentro de una actividad ---------- */
+.actividad-header {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 22px 24px;
+  margin-bottom: 22px;
+  border-top: 6px solid var(--dorado);
+}
+.actividad-header h2 {
+  color: var(--azul-oscuro);
+  margin: 0 0 6px;
+}
+.actividad-header .descripcion-contexto {
+  color: var(--gris-texto);
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* ---------- Tarjeta de consigna / ejercicio ---------- */
+.tarjeta-consigna {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 22px 24px;
+  margin-bottom: 20px;
+}
+.tarjeta-consigna h3 {
+  color: var(--azul-oscuro);
+  margin-top: 0;
+  font-size: 1.05rem;
+}
+.tarjeta-consigna .enunciado {
+  margin-bottom: 14px;
+  line-height: 1.55;
+}
+.tarjeta-consigna table {
+  border-collapse: collapse;
+  width: 100%;
+  margin: 12px 0;
+}
+.tarjeta-consigna th, .tarjeta-consigna td {
+  border: 1px solid #cfe0ee;
+  padding: 8px 10px;
+  text-align: center;
+  font-size: 0.92rem;
+}
+.tarjeta-consigna th { background: var(--celeste); color: var(--azul-oscuro); }
+
+/* ---------- Preguntas individuales ---------- */
+.pregunta {
+  margin-bottom: 16px;
+  padding: 14px 16px;
+  border: 1px solid #e2edf6;
+  border-radius: 10px;
+  background: #fafcff;
+}
+.pregunta label {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 600;
+  color: var(--gris-texto);
+}
+.pregunta .ayuda {
+  font-weight: 400;
+  font-size: 0.82rem;
+  color: var(--gris-suave);
+  display: block;
+  margin-top: 2px;
+}
+
+.fila-respuesta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+input[type="text"], input[type="number"], select {
+  padding: 9px 12px;
+  border: 2px solid #cfe0ee;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-family: var(--fuente);
+  min-width: 90px;
+}
+input[type="text"]:focus, input[type="number"]:focus, select:focus {
+  outline: none;
+  border-color: var(--azul);
+}
+input.correcta { border-color: var(--verde-ok); background: #eafaf0; }
+input.incorrecta { border-color: var(--rojo-error); background: #fdecea; }
+
+.retro {
+  margin-top: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  display: none;
+}
+.retro.mostrar { display: block; }
+.retro.ok { color: var(--verde-ok); }
+.retro.mal { color: var(--rojo-error); }
+
+.opciones-mc {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.opciones-mc label {
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+}
+.opciones-mc input[type="radio"] { min-width: auto; }
+
+/* ---------- Panel de controles / resultado ---------- */
+.panel-controles {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  box-shadow: var(--sombra);
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  position: sticky;
+  bottom: 14px;
+}
+
+.resultado-final {
+  background: linear-gradient(120deg, #eaf4fc, #ffffff);
+  border: 2px solid var(--azul-claro);
+  border-radius: var(--radio);
+  padding: 24px;
+  text-align: center;
+  margin-top: 20px;
+}
+.resultado-final .puntaje-grande {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: var(--azul-oscuro);
+}
+.resultado-final p { color: var(--gris-texto); }
+.resultado-final .estado-envio {
+  font-size: 0.85rem;
+  margin-top: 10px;
+  color: var(--gris-suave);
+}
+
+/* ---------- Modal nombre alumno ---------- */
+.overlay-modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 30, 50, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  padding: 16px;
+}
+.caja-modal {
+  background: var(--blanco);
+  border-radius: var(--radio);
+  padding: 26px;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+  text-align: center;
+}
+.caja-modal h3 { color: var(--azul-oscuro); margin-top: 0; }
+.caja-modal input { width: 100%; margin: 14px 0; }
+
+/* ---------- Footer ---------- */
+.app-footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--gris-suave);
+  font-size: 0.82rem;
+}
+
+@media (max-width: 560px) {
+  .app-header .header-inner { flex-direction: column; align-items: flex-start; }
+  .panel-controles { flex-direction: column; align-items: stretch; }
+  .panel-controles .boton { width: 100%; }
+}

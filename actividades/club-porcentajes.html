@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Club del Barrio: porcentajes | Aventureros de la Matemática</title>
+  <link rel="stylesheet" href="../css/styles.css" />
+</head>
+<body>
+
+  <header class="app-header">
+    <div class="header-inner">
+      <a class="volver-link" href="../index.html">⬅ Volver al índice</a>
+      <div id="chip-alumno" class="chip-alumno">👤 Ingresar nombre</div>
+    </div>
+  </header>
+
+  <main class="contenedor">
+
+    <section class="actividad-header">
+      <h2>El Club del Barrio: porcentajes y proporciones</h2>
+      <p class="descripcion-contexto">
+        La Comisión Directiva del club encuestó a 2.000 alumnos de 7° grado
+        de escuelas cercanas sobre su deporte preferido. Usá esa información
+        para resolver los ejercicios.
+      </p>
+      <table>
+        <thead><tr><th>Deporte preferido</th><th>Porcentaje de alumnos</th></tr></thead>
+        <tbody>
+          <tr><td>Fútbol</td><td>40%</td></tr>
+          <tr><td>Vóley</td><td>20%</td></tr>
+          <tr><td>Básquet</td><td>25%</td></tr>
+          <tr><td>Handball</td><td>10%</td></tr>
+          <tr><td>Yudo</td><td>5%</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="tarjeta-consigna" id="lista-preguntas">
+
+      <div class="pregunta" data-enunciado-corto="Alumnos que eligieron fútbol">
+        <label>1. Si el 40% de los 2.000 alumnos encuestados eligió fútbol, ¿cuántos alumnos son?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="800" data-tolerancia="0" placeholder="cantidad" />
+          <span>alumnos</span>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Alumnos que eligieron vóley">
+        <label>2. ¿Cuántos alumnos eligieron vóley (20%)?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="400" data-tolerancia="0" placeholder="cantidad" />
+          <span>alumnos</span>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Alumnos que eligieron básquet">
+        <label>3. ¿Cuántos alumnos eligieron básquet (25%)?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="500" data-tolerancia="0" placeholder="cantidad" />
+          <span>alumnos</span>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Alumnos que eligieron yudo">
+        <label>4. El profesor de yudo arma grupos de hasta 10 socios. Si van todos los que eligieron yudo (5% de 2.000), ¿cuántos grupos se forman?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="10" data-tolerancia="0" placeholder="grupos" />
+        </div>
+        <span class="ayuda">Pensá primero cuántos alumnos eligieron yudo.</span>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Profesores de yudo necesarios">
+        <label>5. Si cada profesor de yudo puede cubrir solamente 3 turnos (grupos), ¿cuántos profesores necesita contratar el club?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="4" data-tolerancia="0" placeholder="profesores" />
+        </div>
+        <span class="ayuda">Recordá prestarle atención al resto de la división.</span>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Grados del sector fútbol en el gráfico circular">
+        <label>6. Para armar el gráfico circular, ¿cuántos grados de los 360° le corresponden al sector de fútbol (40%)?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="144" data-tolerancia="0" placeholder="grados" />
+          <span>°</span>
+        </div>
+        <span class="ayuda">Pista: 360° representa el 100%.</span>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Rifa: porcentaje para vestuarios">
+        <label>
+          7. El club vende una rifa de 1.500 números. Del total recaudado, 2/5 se destina al
+          campeonato y 25% a material deportivo. El resto queda para los vestuarios.
+          ¿Qué porcentaje de la recaudación queda para los vestuarios?
+        </label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="35" data-tolerancia="0" placeholder="porcentaje" />
+          <span>%</span>
+        </div>
+        <span class="ayuda">2/5 equivale a 40%.</span>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Rifa con 800 números vendidos: material deportivo">
+        <label>
+          8. Si solamente se vendieran 800 números de la rifa, ¿cuántos números corresponderían
+          al material deportivo (25%)?
+        </label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="200" data-tolerancia="0" placeholder="números" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Tabla vasos-litros: 8 vasos">
+        <label>
+          9. En la cantina, cada vaso de gaseosa es de 250 ml (0,25 litros). ¿Cuántos litros de
+          gaseosa se necesitan para llenar 8 vasos?
+        </label>
+        <div class="fila-respuesta">
+          <input type="text" data-respuesta="2" data-tipo="numero" data-tolerancia="0.01" placeholder="litros" />
+          <span>litros</span>
+        </div>
+        <span class="retro"></span>
+      </div>
+
+      <div class="pregunta" data-enunciado-corto="Tabla vasos-litros: vasos para 3 litros">
+        <label>10. Con esos mismos 0,25 litros por vaso, ¿cuántos vasos se pueden llenar con 3 litros de gaseosa?</label>
+        <div class="fila-respuesta">
+          <input type="number" data-respuesta="12" data-tolerancia="0" placeholder="vasos" />
+        </div>
+        <span class="retro"></span>
+      </div>
+
+    </section>
+
+    <section class="panel-controles">
+      <span id="contador-preguntas">10 ejercicios para resolver</span>
+      <button class="boton" id="btn-corregir">Corregir</button>
+    </section>
+
+    <section id="resultado-final" class="resultado-final" style="display:none;">
+      <div class="puntaje-grande" id="texto-puntaje"></div>
+      <p id="texto-mensaje"></p>
+      <div class="estado-envio" id="estado-envio"></div>
+      <a class="boton secundario" href="../index.html">Volver al índice</a>
+    </section>
+
+  </main>
+
+  <script src="../js/config.js"></script>
+  <script src="../js/activities-data.js"></script>
+  <script src="../js/common.js"></script>
+  <script src="club-porcentajes.js"></script>
+</body>
+</html>
